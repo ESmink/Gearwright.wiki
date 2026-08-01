@@ -20,4 +20,4 @@ Gearwright currently targets Vintage Story 1.22.3.
 
 Source code and releases are available in the [Gearwright repository](https://github.com/ESmink/Gearwright).
 
-See [Ideas](Ideas) for possible future systems.
+See [Ideas](Ideas) for possible future systems. [Power Control and Storage Mechanisms](Power-Control-and-Storage-Mechanisms) collects sourced design options for unreliable inputs, storage, automatic control, and a future rotational steam engine.

@@ -2,6 +2,8 @@
 
 These are possible directions for Gearwright. They are not release commitments.
 
+See [Power Control and Storage Mechanisms](Power-Control-and-Storage-Mechanisms) for sourced research on unreliable inputs, flywheels and other storage, automatic clutches and brakes, and the support equipment needed by a rotational steam engine.
+
 ## Workshop machines
 
 - A powered pottery wheel with reusable profile tools
