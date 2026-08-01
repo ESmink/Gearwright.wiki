@@ -1,6 +1,6 @@
 # Gearwright
 
-Gearwright is a Vintage Story mod about gear-driven workshop machinery. Its machines are designed to fit the game's existing mechanical-power system and make their operation easy to understand.
+Gearwright is an early-development Vintage Story mod for gear-driven workshop machinery. Planned machines will use the existing mechanical-power system and show their operating state.
 
 ## Current build
 
@@ -19,3 +19,5 @@ Gearwright currently targets Vintage Story 1.22.3.
 - steam equipment that moves heat between machines and work areas.
 
 Source code and releases are available in the [Gearwright repository](https://github.com/ESmink/Gearwright).
+
+See [Ideas](Ideas) for possible future systems.
