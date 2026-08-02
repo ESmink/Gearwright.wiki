@@ -21,7 +21,7 @@ See [Power Control and Storage Mechanisms](Power-Control-and-Storage-Mechanisms)
 - Bucket elevators for vertical transport
 - Augers for grain and other loose material
 - Short belt conveyors for visible item movement
--- alternative option: keep using the vanilla pipes, but mod them to have windows, add vacuum pulling and sorting machines for basic transport, add a more advanced system like a 3d item elevator for late game smart storage.
+  - alternative option: keep using the vanilla pipes, but mod them to have windows, add vacuum pulling and sorting machines for basic transport, add a more advanced system like a 3d item elevator for late game smart storage.
 - Sorting screens based on size, density, or material class
 - A central storehouse built from real crates on a rotating carousel
 - Cam drums or punched plates for fixed crafting sequences
