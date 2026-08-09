@@ -28,7 +28,7 @@ See [Power Control and Storage Mechanisms](Power-Control-and-Storage-Mechanisms)
 
 ## Farming and animals
 
-- Pumps, header tanks, valves, sprinklers, and irrigation lines
+- Valves, powered pumps, and header-tank controls for the existing [pipe and sprinkler system](Liquid-Pipes-and-Sprinklers)
 - Greenhouse heating pipes for winter crops
 - Temperature-controlled greenhouse vents
 - Seed and fertilizer drills
