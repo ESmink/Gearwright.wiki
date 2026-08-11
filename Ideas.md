@@ -4,6 +4,8 @@ These are possible directions for Gearwright. They are not release commitments.
 
 See [Power Control and Storage Mechanisms](Power-Control-and-Storage-Mechanisms) for sourced research on unreliable inputs, flywheels and other storage, automatic clutches and brakes, and the support equipment needed by a rotational steam engine.
 
+The main Wiki organizes these directions into [Rotational Power](Rotational-Power), [Steam and Heat](Steam-and-Heat), [Workshop Machines](Workshop-Machines), [Material Handling](Material-Handling), [Food and Processing](Food-and-Processing), [Farming and Greenhouses](Farming-and-Greenhouses), and [Surveying and Chemistry](Surveying-and-Chemistry).
+
 ## Workshop machines
 
 - A powered pottery wheel with reusable profile tools
@@ -21,19 +23,26 @@ See [Power Control and Storage Mechanisms](Power-Control-and-Storage-Mechanisms)
 - Bucket elevators for vertical transport
 - Augers for grain and other loose material
 - Short belt conveyors for visible item movement
-  - alternative option: keep using the vanilla pipes, but mod them to have windows, add vacuum pulling and sorting machines for basic transport, add a more advanced system like a 3d item elevator for late game smart storage.
+- An alternative path using extended vanilla item pipes with windows, vacuum pulling, and physical sorting, followed by a later three-dimensional item elevator or smart storehouse
 - Sorting screens based on size, density, or material class
 - A central storehouse built from real crates on a rotating carousel
 - Cam drums or punched plates for fixed crafting sequences
 
 ## Farming and animals
 
-- Valves, powered pumps, and header-tank controls for the existing [pipe and sprinkler system](Liquid-Pipes-and-Sprinklers)
+- Valves, powered pumps, and header-tank controls for [fluid transport](Fluid-Transport) and irrigation
 - Greenhouse heating pipes for winter crops
 - Temperature-controlled greenhouse vents
 - Seed and fertilizer drills
 - Hopper-fed animal troughs
 - Short-range animal lures for supported species
+
+## Food and meals
+
+- Powered milling, pressing, mixing, and portioning with visible inputs and outputs
+- Reusable forms, cutters, or dies for shaped foods
+- Hot-water or steam-heated pots, vats, and drying rooms
+- New meals whose preparation makes practical use of workshop technology
 
 ## Surveying
 

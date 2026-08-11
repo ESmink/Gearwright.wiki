@@ -1,39 +1,17 @@
 # Gearwright
 
-Gearwright 0.1.0 adds copper liquid pipes and pressure-driven crop irrigation to Vintage Story 1.22.3.
+Gearwright is a Vintage Story technology and workshop expansion built around machinery whose operation can be read from its shape, motion, sound, and surroundings. Its scope includes rotational power, steam and heat, fluid systems, workshop machines, tools, food processing, farming, material handling, surveying, and chemistry.
 
-## Start here
+The Wiki covers both available equipment and design directions. Individual pages state their status so the catalogue can grow without presenting planned ideas as released features.
 
-- [Build your first water line](Getting-Started) for a complete survival-mode setup.
-- [Pipes and pressure](Liquid-Pipes-and-Sprinklers) explains ports, nozzles, gravity, outlets, windows, and steam.
-- [Crop irrigation](Irrigation) compares Steel Sprinklers and Bronze Irrigator Pipes.
-- [Troubleshooting](Troubleshooting) lists the common reasons a pipe network stops or loses water.
+## Technologies and systems
 
-Press `H` in game and search for a part by name to see its crafting recipe and concise operating instructions.
+| Power and control | Workshop and production | Land and materials |
+| --- | --- | --- |
+| [Rotational Power](Rotational-Power)<br>[Steam and Heat](Steam-and-Heat)<br>[Fluid Transport](Fluid-Transport)<br>[Fluid Pressure](Fluid-Pressure)<br>[Automation and Control](Automation-and-Control) | [Workshop Machines](Workshop-Machines)<br>[Material Handling](Material-Handling)<br>[Tools and Components](Tools-and-Components)<br>[Food and Processing](Food-and-Processing) | [Farming and Greenhouses](Farming-and-Greenhouses)<br>[Crop Irrigation](Irrigation)<br>[Surveying and Chemistry](Surveying-and-Chemistry) |
 
-## Survival parts
+## Catalogues and project notes
 
-| Part | Use |
-| --- | --- |
-| Copper Pipe | Stores up to 10 L and carries one liquid through open connections. |
-| Copper Pipe Nozzle | Moves liquid between a pipe and an adjacent unsealed container. It can also be used as a drain or overflow. |
-| Steel Sprinkler | Attaches below a Copper Pipe and waters a circular area. |
-| Bronze Irrigator Pipe | Hangs below a ceiling and waters three rows with less pressure and water than a sprinkler. |
-| Plain glass | Installs on a pipe face as an inspection window. |
-| Copper plate | Installs on an open, air-facing port as a visible flange. |
-
-A wrench opens and closes individual Copper Pipe ports. Sneak-right-click an installed attachment with an empty hand to remove and recover it.
-
-## Creative and legacy parts
-
-The Creative Pipe Source supplies any containable liquid or Gearwright steam at a chosen pressure. Right-click it to choose the content and set 0–1000 kPa. A setting of 0 turns it off.
-
-Steam currently has no survival source or machine use. It is available through the Creative Pipe Source for testing pipe behavior.
-
-The Potter's Profile Tool is a creative-only model with no action. The Deprecated Gravity Drain may remain in old worlds, but it no longer supplies pipes; replace it with a Copper Pipe Nozzle connected to an unsealed liquid container.
-
-Source code and releases are available in the [Gearwright repository](https://github.com/ESmink/Gearwright).
-
-## Project notes
-
-Possible future directions and supporting design research are kept in [Research and Ideas](Research-and-Ideas). These notes are separate from the player guide and are not release commitments.
+| Equipment | Design notes | Project |
+| --- | --- | --- |
+| [Items and Blocks](Items-and-Blocks) | [Research and Ideas](Research-and-Ideas)<br>[Idea Catalogue](Ideas)<br>[Power Control and Storage Research](Power-Control-and-Storage-Mechanisms) | [Source code and releases](https://github.com/ESmink/Gearwright)<br>Target game: Vintage Story 1.22.3 |

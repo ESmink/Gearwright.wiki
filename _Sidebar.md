@@ -1,10 +1,26 @@
-**Gearwright player guide**
+**Gearwright**
 
 - [Home](Home)
-- [Build Your First Water Line](Getting-Started)
-- [Pipes and Pressure](Liquid-Pipes-and-Sprinklers)
-- [Crop Irrigation](Irrigation)
-- [Troubleshooting](Troubleshooting)
+- [Items and Blocks](Items-and-Blocks)
+
+**Technologies**
+
+- [Rotational Power](Rotational-Power)
+- [Steam and Heat](Steam-and-Heat)
+- [Fluid Transport](Fluid-Transport)
+- [Automation and Control](Automation-and-Control)
+
+**Workshop**
+
+- [Workshop Machines](Workshop-Machines)
+- [Material Handling](Material-Handling)
+- [Tools and Components](Tools-and-Components)
+- [Food and Processing](Food-and-Processing)
+
+**Land and materials**
+
+- [Farming and Greenhouses](Farming-and-Greenhouses)
+- [Surveying and Chemistry](Surveying-and-Chemistry)
 
 **Project notes**
 

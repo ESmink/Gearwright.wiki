@@ -1,8 +1,8 @@
 # Research and Ideas
 
-These pages record possible directions for Gearwright and the research behind them. They do not describe released features or make release commitments.
+These pages record possible directions for Gearwright and the research behind them. They do not make release commitments. Topic pages elsewhere in the Wiki use status labels to separate available mechanics from design directions.
 
-For current operating instructions, start with [Build Your First Water Line](Getting-Started) or return to the [player guide](Home).
+Return to the [Wiki index](Home), or browse the technology pages for [Rotational Power](Rotational-Power), [Steam and Heat](Steam-and-Heat), [Automation and Control](Automation-and-Control), and [Material Handling](Material-Handling).
 
 ## Idea catalogue
 

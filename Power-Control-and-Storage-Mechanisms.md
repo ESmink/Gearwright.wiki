@@ -2,6 +2,8 @@
 
 This is design research, not a release commitment. It collects mechanisms that could make a Gearwright workshop tolerate variable input, store surplus power, and stop or disconnect machinery without a player standing beside it.
 
+For shorter system overviews, see [Rotational Power](Rotational-Power), [Automation and Control](Automation-and-Control), and [Steam and Heat](Steam-and-Heat).
+
 Vanilla Vintage Story already has manual brakes and clutches. Its large wooden gear can combine torque from several inputs, with the fastest input setting the resulting speed. Gearwright should add isolation, storage, and automatic control rather than duplicate that equipment. See the Vintage Story Wiki's [mechanical power overview](https://wiki.vintagestory.at/Mechanical_Power) for the current baseline.
 
 No clutch, governor, gearbox, or brake can replace missing energy. A clutch can disconnect a weak source, a gearbox can exchange speed for torque, and a governor can reduce excess input. Only a storage mechanism can keep a machine running after every source has stopped.
