@@ -21,13 +21,12 @@ The wheel adds a stateful node to the vanilla mechanical network:
 
 Several flywheels can share a network. Each stores momentum independently and adds its own bearing loss. Looking at a placed flywheel shows its stored speed in rpm.
 
-Changing the drivetrain topology is a current limitation. Adding or removing an
-axle, gear, clutch, or other connected block makes Vintage Story rebuild or
-merge mechanical networks. That transition can replace the network's current
-speed abruptly even though the flywheel keeps its own stored-speed state. The
-flywheel reliably buffers a power source becoming weaker or stopping while the
-connected blocks remain in place; seamless momentum transfer across topology
-changes is still under investigation.
+The flywheel maintains its own one-node Vanilla mechanical network when it is
+isolated. If an axle, gear, or other drivetrain block is removed and Vintage
+Story rebuilds the network, the flywheel creates or rediscovers a valid network
+without discarding its stored speed. When a compatible drivetrain reconnects,
+the flywheel joins that network and brings its stored inertia into the new
+system. This maintenance check is server-side and runs five times per second.
 
 ## Crafting
 

@@ -1,10 +1,22 @@
 # Power Control and Storage Mechanisms
 
-This is design research, not a release commitment. The [Small Flywheel](Small-Flywheel) is now available; the other mechanisms described here remain proposals. It collects mechanisms that could make a Gearwright workshop tolerate variable input, store surplus power, and stop or disconnect machinery without a player standing beside it.
+This page combines implemented mechanisms and design research. The [Small Flywheel](Small-Flywheel), controlled vanilla clutch/transmission behavior, and [Overrunning Transmission](Overrunning-Transmission) are available; the other mechanisms described here remain proposals.
 
 For shorter system overviews, see [Rotational Power](Rotational-Power), [Automation and Control](Automation-and-Control), and [Steam and Heat](Steam-and-Heat).
 
-Vanilla Vintage Story already has manual brakes and clutches. Its large wooden gear can combine torque from several inputs, with the fastest input setting the resulting speed. Gearwright should add isolation, storage, and automatic control rather than duplicate that equipment. See the Vintage Story Wiki's [mechanical power overview](https://wiki.vintagestory.at/Mechanical_Power) for the current baseline.
+Vanilla Vintage Story already has manual brakes and clutches. Its large wooden gear can combine torque from several inputs, with the fastest input setting the resulting speed. Gearwright now keeps the two ends of every vanilla transmission in separate vanilla mechanical networks and uses the adjacent vanilla clutch to enable or disable a scripted coupling between them. This avoids the destructive network merge/split lifecycle while preserving the familiar blocks and renderer. See the Vintage Story Wiki's [mechanical power overview](https://wiki.vintagestory.at/Mechanical_Power) for the current baseline.
+
+## Experimental controlled clutch
+
+The current test implementation preserves the vanilla transmission and clutch asset codes, shapes, recipes, rendering, and persisted engaged state. It changes their mechanical behavior:
+
+- Each transmission end attaches to its neighboring vanilla shaft network through a separate terminal node.
+- The transmission block itself never becomes a through-node, so engaging or disengaging the clutch cannot merge or split the two networks.
+- While engaged, a server-authoritative solver applies equal-and-opposite speed changes at a bounded rate until the local shaft speeds agree. Its correction rate rises with the speed difference, so a large mismatch closes more aggressively than a small one.
+- While disengaged, neither side exchanges rotation through the transmission; both networks continue to exist and simulate independently.
+- If another mechanical path already connects the two ends, the clutch reports that it is bypassed rather than trying to couple one network to itself.
+
+This stage deliberately uses equal terminal inertia. It does not yet calculate inertia from every component in a network, cap transferable torque, simulate clutch slip, or add a one-block flywheel for small isolated branches. Those choices follow the in-game test of the permanent network boundary.
 
 No clutch, governor, gearbox, or brake can replace missing energy. A clutch can disconnect a weak source, a gearbox can exchange speed for torque, and a governor can reduce excess input. Only a storage mechanism can keep a machine running after every source has stopped.
 
@@ -29,9 +41,11 @@ No clutch, governor, gearbox, or brake can replace missing energy. A clutch can 
 
 ### Overrunning ratchet coupling
 
+**Implemented as the [Overrunning Transmission](Overrunning-Transmission).**
+
 This is the best direct answer when an input stops or turns more slowly than the workshop shaft. A ratchet-and-pawl freewheel transmits torque in one direction, but lets the output overrun the input. More refined roller and sprag clutches do the same job, but a visible pawl is easier to build, animate, and understand at Gearwright's technology level. A [NASA description of a non-backdriveable freewheeling coupling](https://ntrs.nasa.gov/citations/19870007604) states the useful behavior directly: it transmits rotary force in one direction, disengages when the input stops, and prevents the output from back-driving the input. The Smithsonian's [Van Anden velocipede](https://americanhistory.si.edu/collections/object/nmah_843309) had a ratchet freewheel in its front hub in 1869, placing the simple form comfortably within the period.
 
-Proposed behavior:
+Current behavior:
 
 - The block has a marked input, output, and allowed direction.
 - It locks when the input tries to turn the output faster in the allowed direction.
