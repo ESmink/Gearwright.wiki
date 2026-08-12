@@ -6,6 +6,7 @@
 **Technologies**
 
 - [Rotational Power](Rotational-Power)
+  - [Small Flywheel](Small-Flywheel)
 - [Steam and Heat](Steam-and-Heat)
 - [Fluid Transport](Fluid-Transport)
 - [Automation and Control](Automation-and-Control)

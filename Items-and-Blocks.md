@@ -19,6 +19,10 @@ This catalogue links to pages for Gearwright equipment. Each page identifies whe
 
 - [Potter's Profile Tool](Potters-Profile-Tool) — creative placeholder; reserved for the powered pottery direction.
 
+## Mechanical power
+
+- [Small Flywheel](Small-Flywheel) - available; a 3x3x1 vanilla-network flywheel that buffers brief losses of input power.
+
 ## Related systems
 
 - [Fluid Transport](Fluid-Transport)

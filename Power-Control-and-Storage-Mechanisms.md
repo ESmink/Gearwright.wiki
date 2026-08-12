@@ -1,6 +1,6 @@
 # Power Control and Storage Mechanisms
 
-This is design research, not a release commitment. It collects mechanisms that could make a Gearwright workshop tolerate variable input, store surplus power, and stop or disconnect machinery without a player standing beside it.
+This is design research, not a release commitment. The [Small Flywheel](Small-Flywheel) is now available; the other mechanisms described here remain proposals. It collects mechanisms that could make a Gearwright workshop tolerate variable input, store surplus power, and stop or disconnect machinery without a player standing beside it.
 
 For shorter system overviews, see [Rotational Power](Rotational-Power), [Automation and Control](Automation-and-Control), and [Steam and Heat](Steam-and-Heat).
 
@@ -67,6 +67,8 @@ A flyball linkage could adjust the ratio as output speed changes. This should be
 ## Power storage
 
 ### Flywheel assembly
+
+Gearwright now implements the compact E4 [Small Flywheel](Small-Flywheel) as the first version of this mechanism. It uses the vanilla mechanical network and buffers short interruptions. Overspeed damage, housings, and larger flywheel assemblies remain design work.
 
 A flywheel stores kinetic energy in a rotating mass. Adding torque accelerates it; drawing torque slows it. Stored energy follows `E = 1/2 Iω²`, so speed matters strongly. The US Department of Energy's [energy-storage roadmap](https://www.energy.gov/sites/prod/files/2020/12/f81/Energy%20Storage%20Grand%20Challenge%20Roadmap.pdf) notes that flywheels respond quickly and have long cycle life, but are heavy, self-discharge through losses, and need containment for safety. Historic stationary steam engines used the same basic wheel without modern motors or vacuum housings.
 
