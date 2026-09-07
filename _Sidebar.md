@@ -8,8 +8,10 @@
 - [Rotational Power](Rotational-Power)
   - [Small Flywheel](Small-Flywheel)
   - [Overrunning Transmission](Overrunning-Transmission)
+  - [Reciprocating Drive Shaft](Lateral-Crank)
 - [Steam and Heat](Steam-and-Heat)
 - [Fluid Transport](Fluid-Transport)
+  - [Reciprocating Pump](Reciprocating-Pump)
 - [Automation and Control](Automation-and-Control)
 
 **Workshop**

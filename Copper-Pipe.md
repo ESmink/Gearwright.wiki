@@ -20,7 +20,7 @@ Opening a connection that would join filled networks with different contents is 
 
 ## Storage and readout
 
-Each pipe stores up to 10 L of liquid. Steam is measured in standard litres and may exceed 10 standard litres when compressed into the same volume.
+Each pipe has 10 L of nominal liquid volume. Small retained excesses store compression and raise pressure. A full pipe can receive and discharge in the same step when a connected outlet accepts the flow. Steam is measured in standard litres and may exceed 10 standard litres when compressed into the same volume.
 
 Looking at a pipe shows its open ports, content, stored amount, temperature, gauge pressure, and network status. If a connected route crosses an unloaded chunk, the network waits until that route is loaded again.
 

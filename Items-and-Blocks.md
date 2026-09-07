@@ -2,12 +2,15 @@
 
 This catalogue links to pages for Gearwright equipment. Each page identifies whether the subject is available, creative-only, legacy, or a design direction.
 
+In creative mode, the **Gearwright** tab contains every current Gearwright block and item. Legacy entries such as the Deprecated Gravity Drain remain hidden.
+
 ## Fluid equipment
 
 - [Copper Pipe](Copper-Pipe) — available; stores and carries liquids or steam.
 - [Copper Pipe Nozzle](Copper-Pipe-Nozzle) — available; exchanges liquid with containers or forms an outlet.
 - [Pipe Fittings](Pipe-Fittings) — available; inspection windows, flanges, nozzles, and sprinklers installed on pipe faces.
 - [Creative Pipe Source](Creative-Pipe-Source) — creative-only; supplies a selected content and pressure.
+- [Reciprocating Pump](Reciprocating-Pump) — available; an 8 L crank-driven suction and pressure chamber.
 - [Deprecated Gravity Drain](Deprecated-Gravity-Drain) — legacy; retained for old worlds but no longer supplies a network.
 
 ## Irrigation equipment
@@ -22,6 +25,7 @@ This catalogue links to pages for Gearwright equipment. Each page identifies whe
 ## Mechanical power
 
 - [Small Flywheel](Small-Flywheel) - available; a 3x3x1 vanilla-network flywheel that buffers brief losses of input power.
+- [Reciprocating Drive Shaft](Lateral-Crank) - available; converts a horizontal shaft into adjustable reciprocating motion.
 
 ## Related systems
 
