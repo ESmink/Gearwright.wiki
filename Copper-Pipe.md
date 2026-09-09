@@ -28,6 +28,28 @@ Looking at a pipe shows its open ports, content, stored amount, temperature, gau
 
 Plain glass, a [Copper Pipe Nozzle](Copper-Pipe-Nozzle), a [Steel Sprinkler](Steel-Sprinkler), or a copper plate flange can occupy a free face. See [Pipe Fittings](Pipe-Fittings) for placement and removal rules.
 
+## Wooden supports
+
+Right-click a pipe with one plank to fit wooden supports around the whole block. Any wood species works. This addon leaves all six faces available for ports and fittings.
+
+Each pipe end gets a wooden collar. Each side and bottom without a pipe end gets one diagonal beam, dividing the frame into two triangles. The frame fills the block edges and meets neighboring frames continuously in all directions, including vertical stacks. Its edges also meet nearby walls and ground directly. The top planks fit into the upper frame, with open gaps between them. These are local visual supports; they do not form a structural network or make unsupported runs collapse.
+
+The sparse top counts as solid ground for a barrel whenever there is no pipe block directly above. If the pipe continues upward into another pipe, the lower platform disappears. If the upward connection ends at a barrel, the middle plank is omitted so a Copper Pipe Nozzle can reach the barrel. Fit the upward nozzle before placing the barrel, and open any ports needed to connect the rest of the line.
+
+## Insulated casing
+
+Right-click a framed pipe with one more plank to add insulation: two planks in total. Narrow wooden boards line the inside of the frame, giving it a crate appearance. Pipe ends, nozzles and the sprinkler project through openings in the panels. The frame still meets neighboring frames at the block edges.
+
+An insulated pipe counts as a full block for collision and attachments. It blocks daylight and seals rooms like a wooden wall, including floors and ceilings. Adding or removing the lining updates room detection immediately. An open frame alone does not seal a room.
+
+Ports and face fittings keep working inside the casing. The panels cover inspection windows; remove the lining to see through them again. The upward nozzle can still connect to a barrel resting on the casing.
+
+## Removing supports and fittings
+
+Sneak-right-click an insulated pipe with an empty hand to remove its lining and recover that original plank first. Then sneak-right-click the exposed wood to remove the frame and recover its plank. Face fittings can be removed after the lining is off.
+
+In survival, breaking a pipe returns both installed planks and its face fittings once. Plank species and item attributes are preserved separately. If your inventory is full when removing an addon, its item drops beside the pipe. Creative removal and breaking do not return addon items.
+
 ## Related pages
 
 - [Fluid Transport](Fluid-Transport)
