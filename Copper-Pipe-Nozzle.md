@@ -14,9 +14,9 @@ The Copper Pipe Nozzle attaches to a free [Copper Pipe](Copper-Pipe) face. It ex
 
 Against an unsealed liquid source or sink, the nozzle transfers liquid toward the lower-pressure side. An elevated or fuller container can feed a pipe, while a sufficiently pressurized pipe can fill a container.
 
-Pointed into a natural level-7 liquid source, the nozzle becomes an infinite intake only when pipe pressure reaches -70 kPa or lower. The source block is not removed. This strong vacuum requirement sets a minimum automatic-water energy cost for the [Reciprocating Pump](Reciprocating-Pump).
+Point the nozzle into a full natural liquid source block and connect a [Reciprocating Pump](Reciprocating-Pump) to draw from it. Intake begins at -70 kPa or lower and does not remove the source block.
 
-A passive water column or tall run of empty pipes cannot generate this vacuum. Pump-driven suction must reach the nozzle, and lifting from below the pump still costs pressure. Priming suction is rebuilt after loading rather than taken from old saved pipe-pressure values.
+A passive water column or tall run of empty pipes cannot generate this vacuum. Pump-driven suction must reach the nozzle, and lifting from below the pump still costs pressure. Keep the intake short and avoid large lifts for better filling.
 
 Sealed barrels do not exchange liquid. Steam cannot enter an ordinary Vintage Story liquid container. A container with a different liquid does not mix with a filled pipe network.
 

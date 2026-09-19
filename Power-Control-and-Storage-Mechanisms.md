@@ -1,22 +1,14 @@
 # Power Control and Storage Mechanisms
 
-This page combines implemented mechanisms and design research. The [Small Flywheel](Small-Flywheel), controlled vanilla clutch/transmission behavior, and [Overrunning Transmission](Overrunning-Transmission) are available; the other mechanisms described here remain proposals.
+**Design research:** This page contains proposals and historical references, not operating instructions. The [Small Flywheel](Small-Flywheel), controlled vanilla clutch/transmission behavior, and [Overrunning Transmission](Overrunning-Transmission) are available; the other mechanisms described here remain proposals.
 
 For shorter system overviews, see [Rotational Power](Rotational-Power), [Automation and Control](Automation-and-Control), and [Steam and Heat](Steam-and-Heat).
 
-Vanilla Vintage Story already has manual brakes and clutches. Its large wooden gear can combine torque from several inputs, with the fastest input setting the resulting speed. Gearwright now keeps the two ends of every vanilla transmission in separate vanilla mechanical networks and uses the adjacent vanilla clutch to enable or disable a scripted coupling between them. This avoids the destructive network merge/split lifecycle while preserving the familiar blocks and renderer. See the Vintage Story Wiki's [mechanical power overview](https://wiki.vintagestory.at/Mechanical_Power) for the current baseline.
+## Available equipment
 
-## Experimental controlled clutch
+The vanilla Clutch controls its adjacent Transmission. Engaging it brings the two shafts toward the same speed; disengaging it lets each side coast or turn under its own power. A separate route connecting both ends bypasses the clutch.
 
-The current test implementation preserves the vanilla transmission and clutch asset codes, shapes, recipes, rendering, and persisted engaged state. It changes their mechanical behavior:
-
-- Each transmission end attaches to its neighboring vanilla shaft network through a separate terminal node.
-- The transmission block itself never becomes a through-node, so engaging or disengaging the clutch cannot merge or split the two networks.
-- While engaged, a server-authoritative solver applies equal-and-opposite speed changes at a bounded rate until the local shaft speeds agree. Its correction rate rises with the speed difference, so a large mismatch closes more aggressively than a small one.
-- While disengaged, neither side exchanges rotation through the transmission; both networks continue to exist and simulate independently.
-- If another mechanical path already connects the two ends, the clutch reports that it is bypassed rather than trying to couple one network to itself.
-
-This stage deliberately uses equal terminal inertia. It does not yet calculate inertia from every component in a network, cap transferable torque, simulate clutch slip, or add a one-block flywheel for small isolated branches. Those choices follow the in-game test of the permanent network boundary.
+For current placement and operating instructions, see [Rotational Power](Rotational-Power), [Small Flywheel](Small-Flywheel) and [Overrunning Transmission](Overrunning-Transmission).
 
 No clutch, governor, gearbox, or brake can replace missing energy. A clutch can disconnect a weak source, a gearbox can exchange speed for torque, and a governor can reduce excess input. Only a storage mechanism can keep a machine running after every source has stopped.
 
@@ -45,14 +37,7 @@ No clutch, governor, gearbox, or brake can replace missing energy. A clutch can 
 
 This is the best direct answer when an input stops or turns more slowly than the workshop shaft. A ratchet-and-pawl freewheel transmits torque in one direction, but lets the output overrun the input. More refined roller and sprag clutches do the same job, but a visible pawl is easier to build, animate, and understand at Gearwright's technology level. A [NASA description of a non-backdriveable freewheeling coupling](https://ntrs.nasa.gov/citations/19870007604) states the useful behavior directly: it transmits rotary force in one direction, disengages when the input stops, and prevents the output from back-driving the input. The Smithsonian's [Van Anden velocipede](https://americanhistory.si.edu/collections/object/nmah_843309) had a ratchet freewheel in its front hub in 1869, placing the simple form comfortably within the period.
 
-Current behavior:
-
-- The block has a marked input, output, and allowed direction.
-- It locks when the input tries to turn the output faster in the allowed direction.
-- It freewheels when the output is already faster, the input stops, or the input reverses.
-- It adds a small resistance while locked and a smaller bearing loss while freewheeling.
-- A visible pawl and a restrained click make its state readable. The sound should fade at high speed rather than become noise.
-- It does not preserve speed. A workshop still needs storage if all useful inputs disappear.
+See [Overrunning Transmission](Overrunning-Transmission) for placement and current behavior. A workshop still needs storage if all useful inputs disappear.
 
 Place one between each unreliable source and the large gear that merges the sources. A windmill that falls below the shared shaft speed then drops out instead of becoming a load. Sources at nearly the same speed may share load; a much faster source carries it until the others catch up.
 
@@ -82,7 +67,7 @@ A flyball linkage could adjust the ratio as output speed changes. This should be
 
 ### Flywheel assembly
 
-Gearwright now implements the compact E4 [Small Flywheel](Small-Flywheel) as the first version of this mechanism. It uses the vanilla mechanical network and buffers short interruptions. Overspeed damage, housings, and larger flywheel assemblies remain design work.
+The [Small Flywheel](Small-Flywheel) is available and buffers short interruptions. Overspeed damage, housings, and larger flywheel assemblies remain design work.
 
 A flywheel stores kinetic energy in a rotating mass. Adding torque accelerates it; drawing torque slows it. Stored energy follows `E = 1/2 Iω²`, so speed matters strongly. The US Department of Energy's [energy-storage roadmap](https://www.energy.gov/sites/prod/files/2020/12/f81/Energy%20Storage%20Grand%20Challenge%20Roadmap.pdf) notes that flywheels respond quickly and have long cycle life, but are heavy, self-discharge through losses, and need containment for safety. Historic stationary steam engines used the same basic wheel without modern motors or vacuum housings.
 

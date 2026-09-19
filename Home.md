@@ -2,7 +2,7 @@
 
 Gearwright is a Vintage Story technology and workshop expansion built around machinery whose operation can be read from its shape, motion, sound, and surroundings. Its scope includes rotational power, steam and heat, fluid systems, workshop machines, tools, food processing, farming, material handling, surveying, and chemistry.
 
-The Wiki covers both available equipment and design directions. Individual pages state their status so the catalogue can grow without presenting planned ideas as released features.
+Start with [Items and Blocks](Items-and-Blocks) for available equipment. Proposed features are marked as ideas or design directions and are not yet available in-game.
 
 ## Technologies and systems
 

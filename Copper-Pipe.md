@@ -2,7 +2,7 @@
 
 **Status:** Available in survival and creative play.
 
-Copper Pipes are 10 L fluid nodes. They carry containable Vintage Story liquids and Gearwright steam, display local pressure and contents, and accept fittings on individual faces.
+Copper Pipes each hold 10 L. They carry containable Vintage Story liquids and Gearwright steam, display local pressure and contents, and accept fittings on individual faces.
 
 ## Crafting
 
@@ -20,7 +20,7 @@ Opening a connection that would join filled networks with different contents is 
 
 ## Storage and readout
 
-Each pipe has 10 L of nominal liquid volume. Small retained excesses store compression and raise pressure. A full pipe can receive and discharge in the same step when a connected outlet accepts the flow. Steam is measured in standard litres and may exceed 10 standard litres when compressed into the same volume.
+Each pipe has 10 L of nominal liquid volume. Small retained excesses store compression and raise pressure. A full pipe can keep carrying liquid when a connected outlet accepts the flow. Steam is measured in standard litres and may exceed 10 standard litres when compressed into the same volume.
 
 Looking at a pipe shows its open ports, content, stored amount, temperature, gauge pressure, and network status. If a connected route crosses an unloaded chunk, the network waits until that route is loaded again.
 
@@ -32,7 +32,7 @@ Plain glass, a [Copper Pipe Nozzle](Copper-Pipe-Nozzle), a [Steel Sprinkler](Ste
 
 Right-click a pipe with one plank to fit wooden supports around the whole block. Any wood species works. This addon leaves all six faces available for ports and fittings.
 
-Each pipe end gets a wooden collar. Each side and bottom without a pipe end gets one diagonal beam, dividing the frame into two triangles. The frame fills the block edges and meets neighboring frames continuously in all directions, including vertical stacks. Its edges also meet nearby walls and ground directly. The top planks fit into the upper frame, with open gaps between them. These are local visual supports; they do not form a structural network or make unsupported runs collapse.
+Each pipe end gets a wooden collar. Each side and bottom without a pipe end gets one diagonal beam, dividing the frame into two triangles. The frame fills the block edges and meets neighboring frames continuously in all directions, including vertical stacks. Its edges also meet nearby walls and ground directly. The top planks fit into the upper frame, with open gaps between them. Unsupported pipe runs do not collapse.
 
 The sparse top counts as solid ground for a barrel whenever there is no pipe block directly above. If the pipe continues upward into another pipe, the lower platform disappears. If the upward connection ends at a barrel, the middle plank is omitted so a Copper Pipe Nozzle can reach the barrel. Fit the upward nozzle before placing the barrel, and open any ports needed to connect the rest of the line.
 
@@ -48,7 +48,7 @@ Ports and face fittings keep working inside the casing. The panels cover inspect
 
 Sneak-right-click an insulated pipe with an empty hand to remove its lining and recover that original plank first. Then sneak-right-click the exposed wood to remove the frame and recover its plank. Face fittings can be removed after the lining is off.
 
-In survival, breaking a pipe returns both installed planks and its face fittings once. Plank species and item attributes are preserved separately. If your inventory is full when removing an addon, its item drops beside the pipe. Creative removal and breaking do not return addon items.
+In survival, breaking a pipe returns its installed planks and face fittings. If your inventory is full when removing an addon, its item drops beside the pipe. Creative removal and breaking do not return addon items.
 
 ## Related pages
 

@@ -10,7 +10,7 @@ In creative mode, the **Gearwright** tab contains every current Gearwright block
 - [Copper Pipe Nozzle](Copper-Pipe-Nozzle) — available; exchanges liquid with containers or forms an outlet.
 - [Pipe Fittings](Pipe-Fittings) — available; inspection windows, flanges, nozzles, and sprinklers installed on pipe faces.
 - [Creative Pipe Source](Creative-Pipe-Source) — creative-only; supplies a selected content and pressure.
-- [Reciprocating Pump](Reciprocating-Pump) — available; an 8 L crank-driven suction and pressure chamber.
+- [Reciprocating Pump](Reciprocating-Pump) — available; a 4 L shaft-driven pump for liquids and steam.
 - [Deprecated Gravity Drain](Deprecated-Gravity-Drain) — legacy; retained for old worlds but no longer supplies a network.
 
 ## Irrigation equipment
@@ -24,8 +24,10 @@ In creative mode, the **Gearwright** tab contains every current Gearwright block
 
 ## Mechanical power
 
-- [Small Flywheel](Small-Flywheel) - available; a 3x3x1 vanilla-network flywheel that buffers brief losses of input power.
+- [Small Flywheel](Small-Flywheel) - available; a 3x3x1 flywheel that buffers brief losses of input power.
 - [Reciprocating Drive Shaft](Lateral-Crank) - available; converts a horizontal shaft into adjustable reciprocating motion.
+
+- [Overrunning Transmission](Overrunning-Transmission) - available; lets a faster source drive a shaft and freewheels when overtaken.
 
 ## Related systems
 

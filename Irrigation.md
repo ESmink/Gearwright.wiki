@@ -13,7 +13,7 @@ Gearwright irrigation uses fluid pressure to maintain farmland moisture. The two
 
 Both devices find the first farmland one to four blocks below each target. Lower pressure reduces output and the moisture target.
 
-Fresh water raises moisture. Other liquids can pass through the irrigation calculation but mark exposed crops to die on their next growth step. Steam cannot irrigate.
+Fresh water raises moisture. Other liquids kill exposed crops on their next growth step. Steam cannot irrigate.
 
 ## Related farming systems
 

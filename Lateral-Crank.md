@@ -2,30 +2,31 @@
 
 **Status:** Available in survival and creative play.
 
-The Reciprocating Drive Shaft is an inline horizontal axle with one off-axis journal. It converts shaft rotation into the reciprocating motion used by the [Reciprocating Pump](Reciprocating-Pump). Its journal is machine-driven and has no hand grip.
+The Reciprocating Drive Shaft turns a horizontal axle's rotation into the back-and-forth motion used by the [Reciprocating Pump](Reciprocating-Pump). It needs mechanical power; it is not a hand crank.
 
-It can be placed on its own or inline with a horizontal Wooden Axle. When a compatible axle is beside the placement cell, the drive shaft aligns to it automatically; otherwise it follows the player's horizontal facing.
+## Placement
 
-The wooden shaft, iron crank web, and bronze journal rotate as one assembly in the same direction as the connected Wooden Axle, and stop when that network stops. Connecting the axle at the other end does not mirror the journal's orbit. The pump's connecting rod both shifts and rocks during each revolution: its outer bearing follows the journal's circular path while its inner bearing remains pinned to the sliding piston crosshead. This holds for pumps below, above, or beside the shaft and for either direction of rotation.
+Place it inline with a horizontal Wooden Axle. It aligns with a compatible neighboring axle, or follows your facing direction when placed on its own. Axles can connect at either end.
 
-## Placement and appearance
+Attach up to four pumps, one on each face around the shaft. Pumps may be placed first, provided their drive faces point toward the shaft and their pipes align with its axis. The rods arrange themselves around the journal as pumps are added or removed.
 
-Place it inline with a Wooden Axle. With one axle connection it shows a cantilevered web and journal on that side only. Connecting both shaft ends adds the second supporting web.
+## Shared power
 
-One pump can attach to any face perpendicular to the shaft. This allows the pump to hang below the crank, sit above it, or project from either side.
+All attached pumps use the same shaft. A blocked outlet can slow or stop every pump on it. Clear the obstruction and ensure the drive has enough power to resume.
+
+Opposite pumps alternate their delivery strokes. Adjacent pumps work a quarter-turn apart.
 
 ## Journal angle
 
-Before attaching a pump, right-click the drive shaft with an empty hand to advance its journal by 45 degrees. Each drive block keeps its own phase offset, so several pumps on one shaft can be staggered around the cycle.
+With no device attached, right-click the drive shaft with an empty hand to turn its journal by 45 degrees. Each shaft keeps its own setting, so you can stagger pumps along a line of axles.
 
-The angle is locked while a pump is attached.
+Remove all attached devices before changing this angle.
 
 ## Crafting
 
-The recipe uses a Wooden Axle, an oak log, one bronze plate, and two iron plates.
+The recipe uses a Wooden Axle, an oak log, one bronze plate and two iron plates. See the in-game handbook for the layout.
 
 ## Related pages
 
 - [Reciprocating Pump](Reciprocating-Pump)
 - [Rotational Power](Rotational-Power)
-- [Fluid Transport](Fluid-Transport)

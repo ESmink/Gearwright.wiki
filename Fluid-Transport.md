@@ -2,7 +2,7 @@
 
 **Status:** Available.
 
-Fluid transport covers the storage and movement of liquids and steam through readable pipe networks. It uses [Copper Pipes](Copper-Pipe), local pressure, per-face ports, visible contents, fittings, and a mechanically driven [Reciprocating Pump](Reciprocating-Pump). Future infrastructure may add header controls, heated pipework, and more machine interfaces.
+Fluid transport covers the storage and movement of liquids and steam through readable pipe networks. It uses [Copper Pipes](Copper-Pipe), local pressure, per-face ports, visible contents, fittings, and a mechanically driven [Reciprocating Pump](Reciprocating-Pump).
 
 ## Network parts
 
@@ -10,7 +10,7 @@ Fluid transport covers the storage and movement of liquids and steam through rea
 - [Copper Pipe Nozzle](Copper-Pipe-Nozzle) exchanges liquid with containers or the atmosphere.
 - [Pipe Fittings](Pipe-Fittings) add inspection, sealing, and irrigation functions.
 - [Creative Pipe Source](Creative-Pipe-Source) provides test liquids or steam at a selected pressure.
-- [Reciprocating Pump](Reciprocating-Pump) draws and presses pipe contents from a changing piston volume.
+- [Reciprocating Pump](Reciprocating-Pump) draws liquid or steam in and pushes it toward the output.
 
 ## Network rules
 
