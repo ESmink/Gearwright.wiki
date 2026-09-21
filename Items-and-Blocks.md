@@ -26,6 +26,7 @@ In creative mode, the **Gearwright** tab contains every current Gearwright block
 
 - [Small Flywheel](Small-Flywheel) - available; a 3x3x1 flywheel that buffers brief losses of input power.
 - [Reciprocating Drive Shaft](Lateral-Crank) - available; converts a horizontal shaft into adjustable reciprocating motion.
+- [Automatic Bellow](Automatic-Bellow) - supplies a vanilla forge with air from one shaft crank above or below its rear half.
 
 - [Overrunning Transmission](Overrunning-Transmission) - available; lets a faster source drive a shaft and freewheels when overtaken.
 

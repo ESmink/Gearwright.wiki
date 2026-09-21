@@ -9,6 +9,7 @@
   - [Small Flywheel](Small-Flywheel)
   - [Overrunning Transmission](Overrunning-Transmission)
   - [Reciprocating Drive Shaft](Lateral-Crank)
+  - [Automatic Bellow](Automatic-Bellow)
 - [Steam and Heat](Steam-and-Heat)
 - [Fluid Transport](Fluid-Transport)
   - [Reciprocating Pump](Reciprocating-Pump)
@@ -28,6 +29,7 @@
 
 **Project notes**
 
+- [Air Interface](Air-Interface)
 - [Research and Ideas](Research-and-Ideas)
 
 [Source and releases](https://github.com/ESmink/Gearwright)

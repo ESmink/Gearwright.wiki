@@ -2,13 +2,15 @@
 
 **Status:** Available in survival and creative play.
 
-The Reciprocating Drive Shaft turns a horizontal axle's rotation into the back-and-forth motion used by the [Reciprocating Pump](Reciprocating-Pump). It needs mechanical power; it is not a hand crank.
+The Reciprocating Drive Shaft turns a horizontal axle's rotation into the back-and-forth motion used by the [Reciprocating Pump](Reciprocating-Pump) and [Automatic Bellow](Automatic-Bellow). It needs mechanical power; it is not a hand crank.
 
 ## Placement
 
 Place it inline with a horizontal Wooden Axle. It aligns with a compatible neighboring axle, or follows your facing direction when placed on its own. Axles can connect at either end.
 
 Attach up to four pumps, one on each face around the shaft. Pumps may be placed first, provided their drive faces point toward the shaft and their pipes align with its axis. The rods arrange themselves around the journal as pumps are added or removed.
+
+Automatic Bellow can use the upper or lower face instead of a pump. Place the shaft directly below or above the bellow's rear half, crossing its width. It accepts one shaft and prefers an aligned lower shaft, even when stopped. A shaft above drives the top board directly.
 
 ## Shared power
 

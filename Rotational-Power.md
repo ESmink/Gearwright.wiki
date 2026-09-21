@@ -4,7 +4,8 @@ Gearwright machinery connects to Vintage Story's axles and gears. Use a powered 
 
 ## Available equipment
 
-- [Reciprocating Drive Shaft](Lateral-Crank): drives up to four pumps from one horizontal shaft.
+- [Reciprocating Drive Shaft](Lateral-Crank): drives up to four attached pumps or bellows from one horizontal shaft.
+- [Automatic Bellow](Automatic-Bellow): supplies air from one shaft above or below its rear half, preferring the lower connection.
 - [Reciprocating Pump](Reciprocating-Pump): moves liquids or steam through pipes.
 - [Small Flywheel](Small-Flywheel): stores momentum as speed rises and returns it when power falls.
 - [Overrunning Transmission](Overrunning-Transmission): allows a faster source to drive the workshop, then freewheels when the workshop overtakes it.
