@@ -1,36 +1,15 @@
-# Air Interface
+# Air Supply
 
-`Gearwright.Air` is the software connection between air generators and consumers. It has no block, item or rendered attachment. [Automatic Bellow](Automatic-Bellow) is the first generator; the vanilla forge works through the built-in adapter.
+[Automatic Bellow](Automatic-Bellow) supplies air to a burning forge or a [Pneumatic Accumulator](Pneumatic-Item-Transport). Point its nozzle directly into the forge or one of the accumulator's three air sockets, and drive the bellows with a [Reciprocating Drive Shaft](Lateral-Crank).
 
-## Generating air
+## At a forge
 
-During a server simulation step, call:
+Add fuel and light the forge before running the bellows. The bellows helps the forge heat; it does not replace fuel or light an unlit forge.
 
-```csharp
-AirDelivery.Deliver(Api, Pos, new AirFlow(rate, seconds, outletFace));
-```
+## For item transport
 
-`Rate` measures air units per real second. `Seconds` is the duration covered by this step. `Amount` is their product. One air unit uses the game's bellows delivery scale: a vanilla hand-bellows action sends 0.2 units. These units do not represent litres or pressure. `Direction` points from the generator toward the receiving block.
+Connect the accumulator's large glass outlet to a sender or tube line. Its leather reservoir rises as it fills and falls as the line uses air. Three bellows driven from below at one revolution per second hold it around half full. Faster shafts build a fuller reserve and supply longer routes.
 
-The generator calculates its rate from the air actually displaced during the step. Shaft speed therefore changes the delivery rate without changing the air in a complete stroke. A reservoir can instead discharge at a fixed rate until empty.
+A full reservoir releases air four times as fast as a half-full one. When the bellows stop, the remaining reserve keeps the line running briefly. More moving items and router branches need more air.
 
-Delivery checks that the source and neighboring destination are loaded, then calls one receiver. Client calls, non-finite values, nonpositive rates and nonpositive durations are rejected. `false` means no delivery occurred. Unreceived air vents; it is not queued for chunk loading or a later connection.
-
-## Receiving air
-
-Implement `IAirReceiver` on a block, block entity, or one of their behaviors:
-
-```csharp
-public void ReceiveAir(IWorldAccessor world, BlockPos position, AirFlow flow)
-{
-    // Rate describes how strongly the generator is blowing during this step.
-    // Amount integrates that rate over Seconds for volume-dependent effects.
-    receivedThisStep += flow.Amount;
-}
-```
-
-Deliveries apply to their stated interval only. Add contributions from multiple generators, and clear any per-step accumulator in the consumer's simulation. Do not continue a remembered rate in later steps without new deliveries. A stopped generator produces no new flow.
-
-The software interface takes priority. If none is found, the adapter calls the game's `IBellowsAirReceiver` with `flow.Amount` and `flow.Direction`. This preserves the forge's normal burning check, heat limits and fuel behavior. A consumer implementing both interfaces is called only once.
-
-This first version delivers directly to the neighboring block. Distribution pipes, backpressure and stored compressed air can be added later without making bellows depend on a particular consumer class.
+Blue specks show airflow through powered tubes. If items slow down or stop, check the bellows' shaft, accumulator reserve, tube directions and whether the whole route is nearby and loaded. See [Pneumatic Item Transport](Pneumatic-Item-Transport) for placement, filtering and troubleshooting.

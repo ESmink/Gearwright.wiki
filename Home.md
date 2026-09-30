@@ -4,6 +4,8 @@ Gearwright is a Vintage Story technology and workshop expansion built around mac
 
 Start with [Items and Blocks](Items-and-Blocks) for available equipment. Proposed features are marked as ideas or design directions and are not yet available in-game.
 
+For moving goods between chests, start with [Pneumatic Item Transport](Pneumatic-Item-Transport).
+
 ## Technologies and systems
 
 | Power and control | Workshop and production | Land and materials |

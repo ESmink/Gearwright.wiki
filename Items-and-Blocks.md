@@ -22,11 +22,21 @@ In creative mode, the **Gearwright** tab contains every current Gearwright block
 
 - [Potter's Profile Tool](Potters-Profile-Tool) — creative placeholder; reserved for the powered pottery direction.
 
+## Item transport
+
+All five parts are craftable. See [Pneumatic Item Transport](Pneumatic-Item-Transport) for setup and controls.
+
+- **Pneumatic Accumulator** — stores air from up to three Automatic Bellows.
+- **Pneumatic Glass Tube** — carries items through straight runs and bends.
+- **Pneumatic Sender** — supplies items from a wooden chest when requested.
+- **Pneumatic Receiver** — requests items for its wooden chest.
+- **Pneumatic Router** — joins tube lines and filters outgoing deliveries.
+
 ## Mechanical power
 
 - [Small Flywheel](Small-Flywheel) - available; a 3x3x1 flywheel that buffers brief losses of input power.
 - [Reciprocating Drive Shaft](Lateral-Crank) - available; converts a horizontal shaft into adjustable reciprocating motion.
-- [Automatic Bellow](Automatic-Bellow) - supplies a vanilla forge with air from one shaft crank above or below its rear half.
+- [Automatic Bellow](Automatic-Bellow) - supplies air to a burning forge or Pneumatic Accumulator.
 
 - [Overrunning Transmission](Overrunning-Transmission) - available; lets a faster source drive a shaft and freewheels when overtaken.
 

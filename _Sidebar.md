@@ -10,6 +10,7 @@
   - [Overrunning Transmission](Overrunning-Transmission)
   - [Reciprocating Drive Shaft](Lateral-Crank)
   - [Automatic Bellow](Automatic-Bellow)
+  - [Air Supply](Air-Interface)
 - [Steam and Heat](Steam-and-Heat)
 - [Fluid Transport](Fluid-Transport)
   - [Reciprocating Pump](Reciprocating-Pump)
@@ -19,6 +20,7 @@
 
 - [Workshop Machines](Workshop-Machines)
 - [Material Handling](Material-Handling)
+  - [Pneumatic Item Transport](Pneumatic-Item-Transport)
 - [Tools and Components](Tools-and-Components)
 - [Food and Processing](Food-and-Processing)
 
@@ -29,7 +31,6 @@
 
 **Project notes**
 
-- [Air Interface](Air-Interface)
 - [Research and Ideas](Research-and-Ideas)
 
 [Source and releases](https://github.com/ESmink/Gearwright)

@@ -1,22 +1,22 @@
 # Automatic Bellow
 
-Automatic Bellow supplies air to a vanilla forge using Gearwright's [Reciprocating Drive Shaft](Lateral-Crank).
+Automatic Bellow supplies air to a burning forge or [Pneumatic Accumulator](Pneumatic-Item-Transport). Power it with a [Reciprocating Drive Shaft](Lateral-Crank).
 
 ## Placement
 
-Point the nozzle directly into an adjacent vanilla forge at the same height. Add fuel and light the forge. Place a drive shaft one block below the rear half of the bellows, with the axle crossing its width. Supply mechanical power through either end of that shaft. The bellows or shaft can be placed first.
+Point the nozzle directly into a forge or accumulator socket. A forge needs fuel and must be lit. Place a drive shaft one block below the rear half of the bellows, with the axle crossing its width. Supply mechanical power through either end of the shaft. Either block can be placed first.
 
-You can put the shaft one block above the rear half instead. The linkage then connects directly to the top board. Its oak posts and braces extend the regular stand, with horizontal beams across the top of the base.
+You can put the shaft one block above the rear half instead; it then drives the top board.
 
-Only one connection is used. If aligned shafts are present above and below, the lower shaft takes priority, even when stopped. Remove the lower shaft to use the upper one. The two shafts remain independent; the bellows does not transfer power between them.
+If both shafts are present, the lower one takes priority even when stopped. Remove it to use the upper shaft. The bellows does not connect their power networks.
 
 ## Operation
 
-With a lower shaft, the bottom chamber pumps air into the upper chamber. Its weighted top board falls as air leaves the nozzle, keeping air flowing during the intake stroke and briefly after the shaft stops. The top board follows the stored air rather than a fixed opposite crank motion.
+Driving from below stores air in the upper chamber, giving a steady supply that continues briefly after stopping. Driving from above gives pulses and slightly more air per revolution. Both arrangements work in either rotation direction.
 
-With an upper shaft, the top board pumps directly. The lower board rises as air passes into the upper chamber, then drops and opens its intake to refill on the return stroke. This produces pulses of air. Both arrangements work in either rotation direction, and the linkage changes automatically when the selected connection changes.
+Faster shafts supply more air. The forge still burns fuel normally; the bellows cannot light it. The nozzle fits directly into the receiving block, so no extra connector is needed.
 
-Faster pumping moves more air per second. The forge applies its normal heating effect and fuel use; blowing air does not ignite an unlit forge. Air flows directly from the nozzle into the neighboring block. There is no extra connector to place.
+For [item transport](Pneumatic-Item-Transport), connect up to three bellows to an accumulator. Three driven from below at one revolution per second each hold its reserve around half full. Higher speed builds a fuller reserve and supplies longer tube lines.
 
 A pump can share the shaft's opposite face. Both devices draw power from that shaft; a stalled pump can stop the bellows too.
 
@@ -26,8 +26,6 @@ A pump can share the shaft's opposite face. Both devices draw power from that sh
 - If the upper shaft turns but the bellows does not move, check for an aligned lower shaft. It retains priority even while stopped.
 - If the bellows moves without heating the forge, check that its nozzle faces the forge and that the forge has burning fuel.
 
-In creative mode, find **Automatic Bellow** in the **Gearwright** or **General** tab. Its item code is `gearwright:automatic-bellow-north`; placement chooses the facing direction.
+In creative mode, find **Automatic Bellow** in the **Gearwright** or **General** tab.
 
-The old vanilla Large Bellows no longer connects to Gearwright shafts. Replace it with Automatic Bellow. Existing stacks and placed blocks are not converted automatically.
-
-For adding generators or consumers in code, see [Air Interface](Air-Interface).
+Vanilla Large Bellows cannot connect to Gearwright shafts; use Automatic Bellow.

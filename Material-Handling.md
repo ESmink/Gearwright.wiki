@@ -1,8 +1,10 @@
 # Material Handling
 
-**Status:** Design direction.
+**Status:** Pneumatic item transport is available; the other equipment below remains design direction.
 
-Material handling moves items and bulk materials between storage and [Workshop Machines](Workshop-Machines). Gearwright favors short, visible routes whose state can be understood from the items and mechanisms in the world.
+Move goods between storage with [Pneumatic Item Transport](Pneumatic-Item-Transport). Automatic Bellows fill a leather accumulator; senders draw items from wooden chests, glass tubes carry them, and receivers put them into destination chests.
+
+Add routers to branch a line and filter its outputs. A receiver requests goods when its chest has room, so a stocked sender needs a connected receiving chest to start moving items.
 
 ## Possible equipment
 
@@ -13,15 +15,10 @@ Material handling moves items and bulk materials between storage and [Workshop M
 - rotating crate carousels for central storage;
 - cam drums or punched plates for fixed production sequences.
 
-Another direction is to extend Vintage Story's existing item pipes with inspection windows, vacuum pulling, and physical sorting, then reserve a more capable three-dimensional elevator or storehouse system for later progression.
-
-## Control
-
-Feeders, gates, clutches, level sensors, and blocked-output states belong to [Automation and Control](Automation-and-Control). Material transport should remain bounded and should not silently delete or duplicate items.
-
 ## Related pages
 
 - [Rotational Power](Rotational-Power)
+- [Automatic Bellow](Automatic-Bellow)
 - [Tools and Components](Tools-and-Components)
 - [Food and Processing](Food-and-Processing)
 - [Ideas](Ideas)
