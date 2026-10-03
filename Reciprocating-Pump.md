@@ -4,6 +4,8 @@
 
 The Reciprocating Pump moves liquid or steam through [Copper Pipes](Copper-Pipe). It needs a powered [Reciprocating Drive Shaft](Lateral-Crank) and has a 4 L pumping chamber.
 
+Lightly tinted glass covers both chamber windows so you can watch the liquid level and piston through them.
+
 ## Placement
 
 Place the pump beside a compatible drive shaft to align it automatically. You can also place the pump first: the face used for placement becomes its drive face, where the shaft must go.

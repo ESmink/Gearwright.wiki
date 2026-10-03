@@ -13,6 +13,8 @@ Move solid items and tools between ordinary single wooden chests. A sender draws
 
 Recipes are in the handbook. In creative mode, find all five pneumatic parts in the **Gearwright** tab.
 
+Lightly tinted glass lets you follow packages through the tubes and see the moving parts inside the machines. The glass stays transparent from the sides and through the open collars at each end.
+
 ## Air supply
 
 The accumulator's leather reservoir rises as it fills. Three bellows driven from below at **one revolution per second each settle around half full**. Faster shafts build a fuller reserve; driving from above supplies slightly more air per revolution. A full accumulator releases air four times as fast as a half-full one, so filling the upper half needs much more shaft speed.

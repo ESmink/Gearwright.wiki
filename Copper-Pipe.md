@@ -28,6 +28,8 @@ Looking at a pipe shows its open ports, content, stored amount, temperature, gau
 
 Plain glass, a [Copper Pipe Nozzle](Copper-Pipe-Nozzle), a [Steel Sprinkler](Steel-Sprinkler), or a copper plate flange can occupy a free face. See [Pipe Fittings](Pipe-Fittings) for placement and removal rules.
 
+Glass makes a lightly tinted inspection window, whether the pipe is empty or full. You can watch its contents through the pane.
+
 ## Wooden supports
 
 Right-click a pipe with one plank to fit wooden supports around the whole block. Any wood species works. This addon leaves all six faces available for ports and fittings.
