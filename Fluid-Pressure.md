@@ -35,7 +35,8 @@ A line crossing an unloaded area pauses until the route is loaded again. Very la
 | Natural-source nozzle intake | Requires -70 kPa or lower |
 | Pipe warning creaks | Begin around 100 kPa |
 
-Creaking indicates high pressure. Pipes do not currently take pressure damage.
+Creaking indicates high pressure and can be heard within five blocks. Check
+the outlet and drive when it occurs. Pipes do not currently take pressure damage.
 
 ## Related pages
 

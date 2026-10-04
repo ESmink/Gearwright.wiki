@@ -18,6 +18,8 @@ A flywheel cannot supply a sustained overload or keep a workshop running through
 
 Disconnecting an axle does not instantly erase the wheel's momentum. Reconnecting the drivetrain lets it exchange power again.
 
+Listen within two blocks for the quiet bearing and rim-air sound. It follows the wheel's speed and fades as the wheel stops, including while coasting after disconnection.
+
 ## Crafting
 
 The recipe uses eight matching hard-stone blocks, four iron plates, four stripped oak logs and one Wooden Axle. The stone type determines the finished variant. See the in-game handbook for the layout.

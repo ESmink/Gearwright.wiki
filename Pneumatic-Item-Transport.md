@@ -23,6 +23,16 @@ After charging, one lower-driven bellow at 1 RPS can supply a simple 128-tube li
 
 Blue specks show airflow through powered tubes and bends. Keep the entire route and both chests loaded by staying nearby. Only the bellows needs a driven shaft; the accumulator, sender, receiver and router need no separate axle, gear insertion or fuel.
 
+## Sound cues
+
+Listen within two blocks for soft airflow through supplied equipment. A Sender's
+tooth contacts follow the rack lifting its tray, then the tray stop, air launch,
+and lighter empty return. A Receiver has a geared rhythm, gate contacts, an
+item catch and soft roller feed. A Router's gate and carriage indexing can
+be heard while it prepares and routes a batch. These varied mechanical sequences
+carry up to five blocks and pause when the mechanism stops. A plain outlet
+gives a sliding and settling cue after the whole batch enters its chest.
+
 ## Direction and elbows
 
 Use your look direction, including up or down, to aim placement. Normally the outlet points opposite your view; hold sneak to point it along your view. Placing against an existing outlet fixes the new inlet to that connection; for tubes, your aim chooses the exit and can form an elbow. Only an outlet meeting an inlet connects. Touching a sealed side does not connect.

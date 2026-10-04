@@ -22,6 +22,8 @@ A single pipe requires a solid ceiling block directly above it. In longer runs, 
 
 Visible oak supports are arranged automatically and are not separate items.
 
+Listen within two blocks for the trickle while liquid and pressure are available.
+
 ## Related pages
 
 - [Crop Irrigation](Irrigation)

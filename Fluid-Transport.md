@@ -20,6 +20,11 @@ Flow depends on local [Fluid Pressure](Fluid-Pressure), pipe filling, height, co
 
 Open side or bottom ports discharge liquid. Open top ports retain the pipe's normal capacity and release overflow. Steam vents only above atmospheric pressure.
 
+Listen within two blocks for moving liquid, nozzle flow, sprinkler spray, and
+irrigator trickle. The running sounds follow the current flow or pressure.
+Pressure creaks can be heard within five blocks; check the outlet and drive
+when they occur. Pipes do not currently burst or take pressure damage.
+
 ## Uses and extensions
 
 - [Crop Irrigation](Irrigation)

@@ -26,6 +26,8 @@ Its moisture target rises with pressure and reaches 100% at 100 kPa. Full output
 
 Fresh water raises farmland moisture. Other liquids can spray but mark exposed crops to die on their next growth step. Steam cannot pass through a sprinkler.
 
+Listen within two blocks for running water while liquid and pressure are available.
+
 ## Related pages
 
 - [Crop Irrigation](Irrigation)

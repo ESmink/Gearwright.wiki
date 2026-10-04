@@ -31,6 +31,11 @@ Any air-facing nozzle vents steam only while the steam is above atmospheric pres
 
 Sneak-right-clicking the nozzle with an empty hand removes and returns it. The exposed face becomes an open port.
 
+## Operating sounds
+
+Listen close for liquid moving through the nozzle. Its running sound stays
+within two blocks.
+
 ## Related pages
 
 - [Fluid Transport](Fluid-Transport)

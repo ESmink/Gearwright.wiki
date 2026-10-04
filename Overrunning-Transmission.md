@@ -16,6 +16,8 @@ The ratchet engages when the input turns faster than the output. It releases whe
 
 It works in either rotation direction. The moving pawls show when it is freewheeling; the tooltip reports whether the ratchet is driving the output.
 
+Listen within two blocks for soft pawl taps while freewheeling. The taps follow the speed difference between the shafts and stop when the shafts turn together. A separate contact marks engagement or release and can be heard within five blocks.
+
 The transmission stores no energy. Add a [Small Flywheel](Small-Flywheel) if the workshop needs to coast through interruptions.
 
 ## Crafting
