@@ -20,8 +20,9 @@ For [item transport](Pneumatic-Item-Transport), connect up to three bellows to a
 
 A pump can share the shaft's opposite face. Both devices draw power from that shaft; a stalled pump can stop the bellows too.
 
-Listen close to hear its motion and air movement while the shaft turns. The
-quiet operating sound stays within two blocks and fades after the shaft stops.
+Listen close for soft air pressure, leather movement and wooden frame contacts
+while the shaft turns. The quiet operating sound stays within two blocks and
+fades after the shaft stops.
 
 ## Troubleshooting
 

@@ -11,9 +11,23 @@ Move solid items and tools between ordinary single wooden chests. A sender draws
 5. Point an [Automatic Bellow](Automatic-Bellow) into one of the accumulator's three air sockets. Drive it with a [Reciprocating Drive Shaft](Lateral-Crank).
 6. Put stones or other supported items in the supply chest and run the bellow. The receiver requests batches of up to eight items whenever its chest has room.
 
-Recipes are in the handbook. In creative mode, find all five pneumatic parts in the **Gearwright** tab.
+Recipes are in the handbook. In creative mode, find all six pneumatic parts in the **Gearwright** tab.
 
 Lightly tinted glass lets you follow packages through the tubes and see the moving parts inside the machines. The glass stays transparent from the sides and through the open collars at each end.
+
+## Keep a chest stocked
+
+Replace the ordinary Receiver with a **Pneumatic Smart Receiver** to maintain up to four item targets. Place it with the same two-click controls, then right-click with an empty hand, or sneak-right-click while holding an item, to open its menu.
+
+Choose a sample from your hotbar or backpack for each row, enter how many to keep, and press **Apply**. The samples stay in your inventory. Each row shows how many are in the chest, how many are coming, and how many are still needed. Use one row per item variant. A target of zero pauses that row; **Clear sample** removes it.
+
+The Smart Receiver requests only the missing quantity, in batches of up to eight. It counts already reserved and travelling items, so a target of 17 arrives as batches of 8, 8 and 1. Taking items out makes it request replacements. Lowering a target leaves surplus in the chest. It requests for its inventory branch; cargo can still pass through the main tube.
+
+Each new order makes the Jonas printer stamp a row and advance it onto the visible paper. It prints as much of the item's displayed name as fits, followed by a small **x** and the quantity ordered in that batch. The grain and printed rows travel together and wrap around the exposed take-up reel. The printer pauses without air and resumes with its saved position and receipts. Older saves begin recording named receipts with their next order. It needs no paper refills. The ordinary receiving gate still accepts cargo that the chest can hold, including unsolicited deliveries.
+
+The recipe combines a Receiver, a finely balanced oscillator, a consummately crafted gearbox, a cupronickel plate and parchment. Check the handbook for the crafting layout.
+
+If a row reports no supply, check the sample variant, sender stock and router filters. For a full destination, free space in the chest. Keep existing delivery routes loaded; an unloaded route can still contain a reserved batch.
 
 ## Air supply
 
@@ -25,11 +39,12 @@ Blue specks show airflow through powered tubes and bends. Keep the entire route 
 
 ## Sound cues
 
-Listen within two blocks for soft airflow through supplied equipment. A Sender's
-tooth contacts follow the rack lifting its tray, then the tray stop, air launch,
-and lighter empty return. A Receiver has a geared rhythm, gate contacts, an
-item catch and soft roller feed. A Router's gate and carriage indexing can
-be heard while it prepares and routes a batch. These varied mechanical sequences
+Listen within two blocks for soft, changing airflow through supplied equipment.
+A Sender's tooth contacts and quieter guide motion follow the rack lifting its
+tray, then the wooden tray stop, air launch, and lighter empty return. A Receiver
+has a geared rhythm, a sliding gate, a wooden item catch and leather roller
+compression. A Router has gate contacts, brass carriage motion and a settling
+stop as it prepares and routes a batch. These varied mechanical sequences
 carry up to five blocks and pause when the mechanism stops. A plain outlet
 gives a sliding and settling cue after the whole batch enters its chest.
 

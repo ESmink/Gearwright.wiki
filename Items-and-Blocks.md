@@ -30,6 +30,7 @@ All five parts are craftable. See [Pneumatic Item Transport](Pneumatic-Item-Tran
 - **Pneumatic Glass Tube** — carries items through straight runs and bends.
 - **Pneumatic Sender** — supplies items from a wooden chest when requested.
 - **Pneumatic Receiver** — requests items for its wooden chest.
+- **Pneumatic Smart Receiver** — uses a Jonas printer to order missing stock for up to four configured item targets.
 - **Pneumatic Router** — joins tube lines and filters outgoing deliveries.
 
 ## Mechanical power

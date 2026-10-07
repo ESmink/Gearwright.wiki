@@ -22,7 +22,7 @@ A single pipe requires a solid ceiling block directly above it. In longer runs, 
 
 Visible oak supports are arranged automatically and are not separate items.
 
-Listen within two blocks for the trickle while liquid and pressure are available.
+Listen within five blocks for a gentle, continuous trickle with occasional quieter pours while liquid and pressure are available. The sound keeps its full close-range volume through 2.5 blocks, then fades gently across nearby crops.
 
 ## Related pages
 

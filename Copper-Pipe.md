@@ -24,8 +24,9 @@ Each pipe has 10 L of nominal liquid volume. Small retained excesses store compr
 
 Looking at a pipe shows its open ports, content, stored amount, temperature, gauge pressure, and network status. If a connected route crosses an unloaded chunk, the network waits until that route is loaded again.
 
-Listen close for moving liquid. Pressure creaks indicate high pressure;
-check the outlet and drive. See [Fluid Pressure](Fluid-Pressure).
+Listen within two blocks for flowing liquid. Pressure creaks begin after five
+seconds strictly above 500 kPa and stop when pressure returns to 500 kPa or
+below. Check the outlet and drive. See [Fluid Pressure](Fluid-Pressure).
 
 ## Fittings
 

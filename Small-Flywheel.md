@@ -18,7 +18,7 @@ A flywheel cannot supply a sustained overload or keep a workshop running through
 
 Disconnecting an axle does not instantly erase the wheel's momentum. Reconnecting the drivetrain lets it exchange power again.
 
-Listen within two blocks for the quiet bearing and rim-air sound. It follows the wheel's speed and fades as the wheel stops, including while coasting after disconnection.
+Listen within two blocks for diffuse rim air, quiet wooden bearing motion and subdued frame settling. The sound follows the wheel's speed and fades as the wheel stops, including while coasting after disconnection.
 
 ## Crafting
 

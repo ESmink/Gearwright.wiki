@@ -20,10 +20,14 @@ Flow depends on local [Fluid Pressure](Fluid-Pressure), pipe filling, height, co
 
 Open side or bottom ports discharge liquid. Open top ports retain the pipe's normal capacity and release overflow. Steam vents only above atmospheric pressure.
 
-Listen within two blocks for moving liquid, nozzle flow, sprinkler spray, and
-irrigator trickle. The running sounds follow the current flow or pressure.
-Pressure creaks can be heard within five blocks; check the outlet and drive
-when they occur. Pipes do not currently burst or take pressure damage.
+Listen within two blocks for flowing liquid and nozzle splashes. Sprinkler
+spray and irrigator trickle reach five blocks so they remain audible below
+overhead runs and across nearby crops. Their volume fades gently with distance.
+The running sounds follow the current flow or pressure.
+Pressure creaks begin after five seconds strictly above 500 kPa and can be heard
+within five blocks. They stop when pressure returns to 500 kPa or below; brief
+pressure spikes do not trigger them. Check the outlet and drive when they
+occur. Pipes do not currently burst or take pressure damage.
 
 ## Uses and extensions
 

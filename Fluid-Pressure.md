@@ -33,10 +33,13 @@ A line crossing an unloaded area pauses until the route is loaded again. Very la
 | [Bronze Irrigator Pipe](Bronze-Irrigator-Pipe) | Full output at 20 kPa |
 | [Steel Sprinkler](Steel-Sprinkler) | Reach increases at 1, 25, 50 and 75 kPa; full output at 100 kPa |
 | Natural-source nozzle intake | Requires -70 kPa or lower |
-| Pipe warning creaks | Begin around 100 kPa |
+| Pipe warning creaks | Begin after five seconds strictly above 500 kPa; strongest at 2000 kPa |
 
-Creaking indicates high pressure and can be heard within five blocks. Check
-the outlet and drive when it occurs. Pipes do not currently take pressure damage.
+Creaking indicates sustained high pressure and can be heard within five blocks.
+It stops when pressure falls to 500 kPa or below. Creaks are spaced at least
+20 seconds apart and much farther apart near the onset pressure. Brief pressure spikes do not
+trigger it; ordinary low-pressure flow has only a water sound. Check the outlet
+and drive when creaking occurs. Pipes do not currently take pressure damage.
 
 ## Related pages
 

@@ -18,7 +18,7 @@ Pumps can sit below, above or beside the shaft. Up to four share one shaft, one 
 
 The piston draws contents in as it moves away from the chamber valves, then pushes them out as it returns. It works in either rotation direction. Delivery pauses during the intake stroke.
 
-Listen within two blocks for piston motion and soft check-valve contacts. Flow sound follows actual intake and delivery. A dry pump can still make mechanical sounds. The mechanical sound fades when the piston stops; flow can remain audible while the chamber fills or drains.
+Listen within two blocks for quiet piston motion, leather compression and rounded check-valve contacts. The valve contacts include a small fitting tap and softer frame settling. Flow sound follows actual intake and delivery. A dry pump can still make mechanical sounds. The mechanical sound fades when the piston stops; flow can remain audible while the chamber fills or drains.
 
 The glass chamber and tooltip show the stored amount. A partly filled chamber keeps its water while the piston crosses the space above it; delivery begins when the piston reaches the liquid. The outlet prevents liquid flowing back into the chamber.
 

@@ -14,9 +14,9 @@ Avoid connecting both ends through another mechanical route: that bypasses the c
 
 The ratchet engages when the input turns faster than the output. It releases when the output becomes clearly faster, allowing a small speed difference before disengaging so it does not repeatedly switch near equal speed.
 
-It works in either rotation direction. The moving pawls show when it is freewheeling; the tooltip reports whether the ratchet is driving the output.
+It works in either rotation direction. Once engaged, it keeps driving when the shafts settle to the same speed. Small corrections under load also keep the pawl engaged. The tooltip, moving pawls and sound all follow the server's actual ratchet state.
 
-Listen within two blocks for soft pawl taps while freewheeling. The taps follow the speed difference between the shafts and stop when the shafts turn together. A separate contact marks engagement or release and can be heard within five blocks.
+Listen within two blocks for short, dry pawl ticks over faint bearing motion while freewheeling. The ticks follow the speed difference between the shafts and stop while the ratchet is engaged, including during loaded speed corrections. A soft seating contact marks engagement or release and can be heard within five blocks. Rapid engagement changes do not produce a continuous rattle.
 
 The transmission stores no energy. Add a [Small Flywheel](Small-Flywheel) if the workshop needs to coast through interruptions.
 

@@ -26,7 +26,7 @@ Its moisture target rises with pressure and reaches 100% at 100 kPa. Full output
 
 Fresh water raises farmland moisture. Other liquids can spray but mark exposed crops to die on their next growth step. Steam cannot pass through a sprinkler.
 
-Listen within two blocks for running water while liquid and pressure are available.
+Listen within five blocks for soft spray and scattered wet impacts while liquid and pressure are available. The sound keeps its full close-range volume through 2.5 blocks, then fades gently across nearby crops.
 
 ## Related pages
 
