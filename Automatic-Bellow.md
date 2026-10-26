@@ -8,6 +8,8 @@ Point the nozzle directly into a forge or accumulator socket. A forge needs fuel
 
 You can put the shaft one block above the rear half instead; it then drives the top board.
 
+The connected side gains its own frame and linkage. The upper drive uses broad iron draw straps and forked fittings on the top board. Both chambers breathe while it runs, and the leather folds stay overlapped throughout the stroke.
+
 If both shafts are present, the lower one takes priority even when stopped. Remove it to use the upper shaft. The bellows does not connect their power networks.
 
 ## Operation
