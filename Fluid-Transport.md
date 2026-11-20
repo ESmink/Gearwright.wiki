@@ -29,6 +29,8 @@ within five blocks. They stop when pressure returns to 500 kPa or below; brief
 pressure spikes do not trigger them. Check the outlet and drive when they
 occur. Pipes do not currently burst or take pressure damage.
 
+Breaking a pump or pipe removes its moving parts and visible contents along with the block. Nearby terrain refreshes automatically, including across chunk borders, with a final refresh after pending terrain work finishes. Models also clear when their chunks unload.
+
 ## Uses and extensions
 
 - [Crop Irrigation](Irrigation)

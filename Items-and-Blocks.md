@@ -20,6 +20,9 @@ In creative mode, the **Gearwright** tab contains every current Gearwright block
 
 ## Tools
 
+- [Cartography Table](Cartography-Table) — creative block; stores shared map markers and displays explored terrain with a manual shared view.
+- [Worldspike](Ground-Surveyor) surveys rock strata, merchant sites and ruins with a powered 3×3×3 striker. It sends a shared pin to a Cartography Table within 16 blocks.
+
 - [Potter's Profile Tool](Potters-Profile-Tool) — creative placeholder; reserved for the powered pottery direction.
 
 ## Item transport

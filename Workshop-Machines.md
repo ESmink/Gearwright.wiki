@@ -19,6 +19,8 @@ Workshop machines turn [Rotational Power](Rotational-Power), steam, tools, and r
 
 ## Driven equipment
 
+The [Cartography Table](Cartography-Table) is available in creative mode. Three supported temporal drives and a helical cam move its waypoint-stamping arm during marker operations. The [Worldspike](Ground-Surveyor) uses rotational power to lift a weighted striker and sends a shared survey pin on impact. Machine delivery recenters an off-screen pin at the current zoom. Personal marker actions preserve manual navigation.
+
 Pumps, bellows, feeders, conveyors, sorting machines, food-processing equipment, and survey drills may use the same power and control vocabulary.
 
 See [Tools and Components](Tools-and-Components), [Food and Processing](Food-and-Processing), [Material Handling](Material-Handling), and [Surveying and Chemistry](Surveying-and-Chemistry).

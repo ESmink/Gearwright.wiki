@@ -140,6 +140,8 @@ Right-click an endpoint with an empty hand to read its status. Machines also nee
 
 Ordinary tubes wait for their broken connections to be restored. Routers can find a different path to the same receiver and resume automatically. Saving and restarting keep waiting batches. Breaking an occupied section drops its items.
 
+Breaking a pneumatic machine removes its complete model, including moving gears, gates, rollers and printer parts. Nearby terrain refreshes automatically, including across chunk borders, with a final refresh after pending terrain work finishes. Accumulators and transport sections also clear their models when their chunks unload.
+
 ## Supported storage and goods
 
 - Use ordinary single wooden chests. Other inventories, aged chests and decorated chests are unsupported.

@@ -20,6 +20,8 @@ Another mechanical route connecting both sides bypasses the clutch. Break that r
 
 Allow enough power for every connected machine. A blocked pump can stop a shared shaft; clear its outlet or disconnect its branch. A flywheel can carry a brief load change, but it cannot replace a continuous power source.
 
+Breaking a machine removes its moving parts along with its frame. Nearby terrain refreshes automatically, including across chunk borders. A final refresh clears old parts that were still being prepared when the block broke. Automatic Bellows also clear pending animations belonging to the removed block; a replacement keeps its own animation.
+
 See the [Vintage Story mechanical power guide](https://wiki.vintagestory.at/index.php/Mechanical_power) for base-game axles, gears and power sources.
 
 ## Proposed equipment

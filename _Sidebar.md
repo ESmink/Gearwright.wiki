@@ -28,6 +28,8 @@
 
 - [Farming and Greenhouses](Farming-and-Greenhouses)
 - [Surveying and Chemistry](Surveying-and-Chemistry)
+  - [Cartography Table](Cartography-Table)
+  - [Worldspike](Ground-Surveyor)
 
 **Project notes**
 
