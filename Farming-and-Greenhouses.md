@@ -1,6 +1,6 @@
 # Farming and Greenhouses
 
-**Status:** Irrigation available; greenhouse and animal systems are design directions.
+Irrigation and steam greenhouse heating are available.
 
 Gearwright farming systems connect workshop infrastructure to crops, controlled environments, and animal care.
 
@@ -10,7 +10,7 @@ Gearwright farming systems connect workshop infrastructure to crops, controlled 
 
 ## Greenhouses
 
-Possible additions include steam or hot-water heating pipes, temperature-controlled vents, valves, powered pumps, and header-tank controls. These systems link farming to [Steam and Heat](Steam-and-Heat) and [Automation and Control](Automation-and-Control).
+Build an insulated copper pipe into a greenhouse wall or floor and place the radiator against it from inside. Two planks fitted to the pipe seal the greenhouse. Steam enters through the back and vents through the grille. With a closed room and a skylit roof, the radiator adds up to 10 °C on top of the usual greenhouse benefit. Its demand falls as the room warms. Temperature-dependent growth and activity use the heated room climate. [Steam and Heat](Steam-and-Heat)
 
 ## Field and animal equipment
 

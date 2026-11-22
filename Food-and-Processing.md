@@ -1,6 +1,10 @@
 # Food and Processing
 
-**Status:** Design direction.
+## Steam cooking station
+
+Run a steam pipe into any side or the underside and open the pipe port toward the cooker. A bolted socket appears at the connection. Right-click the top or a side to open the same cooking window as a firepit. The boiler supplies the heat. The fuel slot stays empty, and the corner vent releases steam while food cooks. A steam interruption pauses the recipe. [Steam and Heat](Steam-and-Heat)
+
+For a meal, right-click the cooker with a pot or place one in the input. Add ingredients through the pot slots and check the recipe preview. Right-click the finished pot with a bowl to serve one portion, or take the pot from the output slot. For individual foods such as meat, put the raw food directly in the input. Shift-right-clicking the cooker with a cookable item adds one when the input has room.
 
 New workshop technologies can support food preparation and meals when they add a clear material or processing step. The aim is to connect food production to machines, tools, heat, and storage without turning meals into passive machine output.
 

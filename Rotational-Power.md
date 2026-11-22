@@ -4,6 +4,8 @@ Gearwright machinery connects to Vintage Story's axles and gears. Use a powered 
 
 ## Available equipment
 
+- A metal crankshaft takes one steam cylinder on either side. Extend the shaft to mix strokes and bores. Supply each cylinder separately for starting torque or feed a larger cylinder from the first one's exhaust using a compound receiver. The original two-block oscillating engine also drives this shaft. [Steam and Heat](Steam-and-Heat)
+
 - [Reciprocating Drive Shaft](Lateral-Crank): drives up to four attached pumps or bellows from one horizontal shaft.
 - [Automatic Bellow](Automatic-Bellow): supplies air from one shaft above or below its rear half, preferring the lower connection.
 - [Reciprocating Pump](Reciprocating-Pump): moves liquids or steam through pipes.
@@ -26,4 +28,4 @@ See the [Vintage Story mechanical power guide](https://wiki.vintagestory.at/inde
 
 ## Proposed equipment
 
-Further workshop machines, automatic controls and steam engines are not available yet. Their ideas are listed under [Workshop Machines](Workshop-Machines), [Automation and Control](Automation-and-Control) and [Research and Ideas](Research-and-Ideas).
+Further workshop machines and automatic controls are listed under [Workshop Machines](Workshop-Machines), [Automation and Control](Automation-and-Control) and [Research and Ideas](Research-and-Ideas).
