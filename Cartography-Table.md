@@ -1,5 +1,7 @@
 # Cartography Table
 
+If a waypoint's map icon is unavailable, the table shows a circle in the waypoint's color.
+
 The Cartography Table is available in the creative inventory and receives reports from Worldspike.
 
 The Cartography Table stores shared map markers and displays explored terrain in the world. Three temporal gears beneath the desk directly drive the shoulder, forearm and stamp rods. A braced rear crossrail and an underside header support all three pylons. Upper clutches, brakes and belts control the arm, with a short helical cam stroke for the stamp. It needs no fuel or external power connection.
