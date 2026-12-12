@@ -1,5 +1,7 @@
 # Food and Processing
 
+The vat makes drinks from brewing grain or fruit, fertilizer from rot or spent fruit mash, linen pulp from flax fibers, and biofuel from sunflower grain, flax grain or parsnips. [Steam-jacketed process vat recipes](Steam-Jacketed-Process-Vat)
+
 ## Steam cooking station
 
 Run a steam pipe into any side or the underside and open the pipe port toward the cooker. A bolted socket appears at the connection. Right-click the top or a side to open the same cooking window as a firepit. The boiler supplies the heat. The fuel slot stays empty, and the corner vent releases steam while food cooks. A steam interruption pauses the recipe. [Steam and Heat](Steam-and-Heat)

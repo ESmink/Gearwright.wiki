@@ -4,9 +4,11 @@ If a waypoint's map icon is unavailable, the table shows a circle in the waypoin
 
 The Cartography Table is available in the creative inventory and receives reports from Worldspike.
 
-The Cartography Table stores shared map markers and displays explored terrain in the world. Three temporal gears beneath the desk directly drive the shoulder, forearm and stamp rods. A braced rear crossrail and an underside header support all three pylons. Upper clutches, brakes and belts control the arm, with a short helical cam stroke for the stamp. It needs no fuel or external power connection.
+The Cartography Table stores shared map markers and displays explored terrain in the world. Three temporal gears beneath the desk directly drive the shoulder, forearm and stamp rods. A braced rear crossrail and an underside header support all three pylons. Upper clutches, brakes and belts control the arm, with a short helical cam stroke for the stamp. Keep a stable [Rift Generator](Rift-Machinery) within 24 blocks in the same claim for marker work. Reading, panning and zooming the map are manual.
 
 ## Place the table
+
+The placement ghost shows the desk and its arm before you click. Walk around the target block to change the facing. A red ghost means the table cannot be placed there. Check the space over both halves as well as the two floor positions.
 
 Find **Cartography Table** in the general or **Gearwright** creative tab. Place it in the normal world with two blocks of width, two blocks of height and one block of depth clear. Any facing variant can be placed; the desk turns toward you. The frame, moving mechanism and map stay aligned in every direction. All four occupied cells must be loaded, free of obstructions and accessible under the claim's building permissions.
 

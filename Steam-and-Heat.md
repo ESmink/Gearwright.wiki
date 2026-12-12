@@ -1,6 +1,6 @@
 # Steam and Heat
 
-Build a coal-fired boiler to heat a greenhouse, cook meals or drive a shaft. Start with one firebox and a kettle directly above it.
+Build a boiler to heat a greenhouse, cook meals or drive a shaft. Start with a kettle directly above a coal firebox or a liquid-fuel burner. The liquid burner takes biofuel from a bucket or pipe. [Liquid-fuel burner](Liquid-Fuel-Burner)
 
 ## Steam in pipes
 

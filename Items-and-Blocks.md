@@ -4,6 +4,10 @@ This catalogue links to pages for Gearwright equipment. Each page identifies whe
 
 In creative mode, the **Gearwright** tab contains every current Gearwright block and item. Legacy entries such as the Deprecated Gravity Drain remain hidden.
 
+## Foundry equipment
+
+- [Steel-tier crucible furnace, straight casting gutter and forked casting bed](Crucible-Foundry)
+
 ## Fluid equipment
 
 - [Copper Pipe](Copper-Pipe) — available; stores and carries liquids or steam.
@@ -19,6 +23,8 @@ In creative mode, the **Gearwright** tab contains every current Gearwright block
 - [Bronze Irrigator Pipe](Bronze-Irrigator-Pipe) — available; supported overhead irrigation for three crop rows.
 
 ## Tools
+
+- [Rift Generator and Rift Stabilizer](Rift-Machinery) — craftable machines that supply temporal drives and protect the workshop.
 
 - [Cartography Table](Cartography-Table) — creative block; stores shared map markers and displays explored terrain with a manual shared view.
 - [Worldspike](Ground-Surveyor) surveys rock strata, merchant sites and ruins with a powered 3×3×3 striker. It sends a shared pin to a Cartography Table within 16 blocks.

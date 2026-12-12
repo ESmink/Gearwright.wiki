@@ -4,6 +4,8 @@ Worldspike drives a weighted striker into a ground shoe and sends one survey res
 
 ## Fit and wind
 
+Keep the Worldspike and its destination table each within 24 blocks of a stable [Rift Generator](Rift-Machinery) in the same claim. The axle winds the ram independently. The strike and table arm draw on the rift. If power fails during a strike, restore it and interact with the Worldspike to deliver the saved report.
+
 1. Right-click the Worldspike while holding a temporal gear. The gear slides flat into the holder beneath the granite ram. In survival this takes one gear from your hand.
 2. Connect a powered Wooden Axle end-to-end with the exposed input shaft, two blocks from the placement point and one block up. A north-facing frame has its input on the west side. An aligned Reciprocating Drive Shaft also works. In creative, a Creative Motor at its default settings can wind the ram through the wooden axle.
 3. Wind the granite ram for about one loaded hour at high shaft speed and torque. The pointer beside the ram shows how far it has risen. Slower drives take longer. The ram keeps its height when the drive stalls or the machine unloads.

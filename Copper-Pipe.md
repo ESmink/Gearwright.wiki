@@ -14,7 +14,24 @@ The in-game handbook shows the crafting-grid arrangement.
 
 ## Connections
 
-A new pipe opens toward the block it was placed against. Holding sneak while placing opens the opposite face instead. A wrench opens or closes a free face. Two adjacent pipes exchange content only when both touching ports are open.
+Aim at the block you want to extend. The placement ghost shows the arms and caps before you click, including any new arm on the pipe you clicked. Red means placement is blocked.
+
+- Click a copper pipe to extend it. Its facing socket opens to meet the new section. A fitting keeps its socket closed.
+- Place a pipe in a gap to join open ports pointing into it. This also works for corners and branches. The other closed pipes beside the gap stay closed.
+- On a bare floor or wall, a first pipe opens toward the surface. If open ports already lead into the gap, the pipe picks those up and leaves the surface capped.
+- Hold sneak while placing to open only the side facing away from the surface. Use this to run lines close together without joining them.
+
+### Change a port
+
+Right-click with a wrench. Aim at the hub to select a face or at any part of an arm, including the collar, to select that arm. Hold sneak to target the opposite port. This lets you reach the back of a pipe against a wall.
+
+| Wrench preview | Result |
+| --- | --- |
+| Green plus | Opens the selected port |
+| Red minus | Closes the selected port |
+| Amber cross | The change is blocked. Check the fitting, claim and connected fluids. |
+
+The wrench changes just the selected pipe. Two adjacent pipes exchange content only when both touching ports are open.
 
 Opening a connection that would join filled networks with different contents is refused. A network normally carries one content at a time.
 

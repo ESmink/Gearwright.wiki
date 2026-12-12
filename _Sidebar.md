@@ -12,6 +12,7 @@
   - [Automatic Bellow](Automatic-Bellow)
   - [Air Supply](Air-Interface)
 - [Steam and Heat](Steam-and-Heat)
+- [Rift Machinery](Rift-Machinery)
 - [Fluid Transport](Fluid-Transport)
   - [Reciprocating Pump](Reciprocating-Pump)
 - [Automation and Control](Automation-and-Control)
@@ -19,6 +20,9 @@
 **Workshop**
 
 - [Workshop Machines](Workshop-Machines)
+  - [Crucible foundry](Crucible-Foundry)
+  - [Opening tier 3 bloomery](Opening-Bloomery)
+  - [Jonas manufacture](Jonas-Manufacture)
 - [Material Handling](Material-Handling)
   - [Pneumatic Item Transport](Pneumatic-Item-Transport)
 - [Tools and Components](Tools-and-Components)

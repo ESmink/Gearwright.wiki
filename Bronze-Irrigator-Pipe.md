@@ -12,6 +12,8 @@ Bronze Irrigator Pipes form straight overhead irrigation runs. They are pipe nod
 
 ## Orientation and coverage
 
+Turn while aiming to see the ghost change direction. It shows which ends will join the line and where the new hangers will go. Red means you cannot place that section. Check the ceiling, the available space and the contents at both ends. The irrigator always stays straight. Use a [Copper Pipe](Copper-Pipe) for a corner or branch.
+
 The pipe follows the horizontal direction the player is looking when placed. Each pipe waters the farmland below it and the two adjacent blocks perpendicular to the run. It searches one to four blocks downward for farmland.
 
 At 20 kPa, each pipe reaches full output, uses 72 L/day, and maintains farmland at no more than 80% moisture. Lower pressure reduces use and the target. Non-water liquids harm crops in the same way as a [Steel Sprinkler](Steel-Sprinkler); steam cannot irrigate.

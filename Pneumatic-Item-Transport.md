@@ -4,6 +4,8 @@ Move solid items and tools between ordinary single wooden chests. A sender draws
 
 ## Build a first line
 
+Start a [Rift Generator](Rift-Machinery) and keep every Sender, Receiver, Smart Receiver and Router within 24 blocks of a stable ring in the same claim. Their temporal gears draw shaft power while they work. A loss of stabilization pauses the mechanism with its parcel in place. Tubes and accumulators use air alone.
+
 1. Place two ordinary single wooden chests with room above them.
 2. Place a **Pneumatic Sender** above the supply chest and a **Pneumatic Receiver** above the destination chest. Right-click once to lock each machine's position and tube direction. Release, look in the direction for its chest branch, then right-click again. Follow the purple arrow; for a downward branch, look down while holding sneak.
 3. Join the sender's outlet to the receiver's inlet with **Pneumatic Glass Tubes**. Follow the placement arrows. Start with a short line.
@@ -18,6 +20,8 @@ Lightly tinted glass lets you follow packages through the tubes and see the movi
 ## Keep a chest stocked
 
 Replace the ordinary Receiver with a **Pneumatic Smart Receiver** to maintain up to four item targets. Place it with the same two-click controls, then right-click with an empty hand, or sneak-right-click while holding an item, to open its menu.
+
+You can make the Jonas oscillator and gearbox for a Smart Receiver on the [Clockmaker’s Comparator](Jonas-Manufacture).
 
 Choose a sample from your hotbar or backpack for each row, enter how many to keep, and press **Apply**. The samples stay in your inventory. Each row shows how many are in the chest, how many are coming, and how many are still needed. Use one row per item variant. A target of zero pauses that row; **Clear sample** removes it.
 

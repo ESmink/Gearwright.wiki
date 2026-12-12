@@ -13,6 +13,8 @@ Fittings occupy individual faces of a [Copper Pipe](Copper-Pipe). A face may hol
 
 Hold the fitting and right-click the intended pipe face to install it. Sneak-right-click a fitting with an empty hand to remove and recover it. Removal leaves an open port, which can be closed with a wrench.
 
+An amber cross on the [wrench preview](Copper-Pipe#change-a-port) means the port cannot change. Remove any fitting on that face before wrenching it. To reach the opposite port, hold sneak while aiming at the hub or an arm.
+
 Breaking a pipe in survival returns its installed fittings. If there is no room in your inventory when removing a fitting, it drops beside the pipe. Creative removal and breaking do not return fitting items.
 
 One plank adds [wooden supports around the whole pipe](Copper-Pipe#wooden-supports). A second plank adds an [insulated crate casing](Copper-Pipe#insulated-casing), making the pipe a full block for rooms, collision and attachments. Neither upgrade occupies a face fitting slot. Pipe ends, nozzles and the sprinkler project through the lining; inspection windows are covered.
